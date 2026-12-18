@@ -1,0 +1,4 @@
+interface:
+  display_name: "福星何大師｜YouTube 雙版解說工作室"
+  short_description: "從影片連結製作繁中解說正片和 Shorts，配好雙縮圖並上架自己的頻道"
+  default_prompt: "用 $fuxing-youtube-explainer 把這個 YouTube 連結做成我自己的繁中解說長片和 Shorts，先給我看片，再依我的指示上架。"
